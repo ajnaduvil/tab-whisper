@@ -1,6 +1,6 @@
 {
   "name": "tab-whisper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A lightweight, browser-only framework for inter-tab/window communication using the Broadcast Channel API",
   "type": "module",
   "main": "dist/index.js",
